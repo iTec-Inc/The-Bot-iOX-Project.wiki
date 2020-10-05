@@ -1,1 +1,3 @@
-Welcome to the Pre-Release v1.2! Coming soon!
+Welcome to the Wiki! This is where we 
+***
+
