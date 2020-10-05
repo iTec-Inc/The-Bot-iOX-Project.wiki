@@ -1,1 +1,1 @@
-![Footer](https://i.ibb.co/mFmf9cm/CF855-A37-0-E27-4-EB4-AF87-F436-B3396-DF4.png)
+JetPack Inc
