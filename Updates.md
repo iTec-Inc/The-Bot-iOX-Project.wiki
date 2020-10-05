@@ -1,7 +1,7 @@
 # Updates 
 
 ## Future Update Info
-In the future we will have a new update (v3.0). The update will be moved to Python. The New Update is already been released for BETA. We recommend the BETA if you want to test the new features of v3.0
+In the future we will have a new update (v2.0). The update will be moved to Python. The New Update is already been released for BETA. We recommend the BETA if you want to test the new features of v3.0
 
 Features Includes:
 * No need for putting the token in the code, Program will ask you.
