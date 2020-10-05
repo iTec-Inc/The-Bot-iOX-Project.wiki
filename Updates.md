@@ -8,7 +8,7 @@ Features Includes:
 * More support for words.
 * You can even add two numbers together. (Type “help” to Bot-iOX in your Discord Server) 
 
-# However we will still update Bot-iOX 1, Look in the [Version 1 Branch](https://github.com/JetPack-Inc/The-Bot-iOX-Project/tree/Version-1) to see.
+### However we will still update Bot-iOX 1, Look in the [Version 1 Branch](https://github.com/JetPack-Inc/The-Bot-iOX-Project/tree/Version-1) to see.
 
 
 ***
